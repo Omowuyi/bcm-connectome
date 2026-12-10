@@ -1,0 +1,26 @@
+[12-09 05:04:53] robustness start (seed 20261209): table /home/omowuyi/natc_confirm/pairs, 2597272 pairs; variants ['theta_w100', 'theta_w1000', 'ccfilter', 'half1', 'half2', 'sigcorr_only']; 100 cortices per rule at drifts 0.25 and 0.5; 32 processes
+[12-09 05:21:48] == theta_w100: 2597228 pairs, 749 presynaptic cells, covariates ['in_silico_sig_corr_cvt', 'readout_similarity_cvt', 'readout_location_distance_cvt']
+[12-09 06:53:46]   drift 0.25 BCM 90/100 (0.900)  COV 1/100 (0.047)  HEBB 2/100 (0.062)  NONE 0/100 (0.030)  COVHEBB 1/100 (0.047)   bar NOT met
+[12-09 06:53:46]   drift 0.5  BCM 100/100 (1.000)  COV 0/100 (0.030)  HEBB 0/100 (0.030)  NONE 0/100 (0.030)  COVHEBB 0/100 (0.030)   bar met
+[12-09 07:01:32]   real counts: (a) BCM 0.0594 p 2.8e-29 True; (b) folds 5 True; (d) beyond COV 0.0581 p 1.7e-27 True; (e) beyond HEBB 0.0499 p 1.9e-21 True; (f) 0.0595 p 6.5e-28 True; (g) 0.0596 p 5.9e-28 True -> GO
+[12-09 07:21:22] == theta_w1000: 2597228 pairs, 749 presynaptic cells, covariates ['in_silico_sig_corr_cvt', 'readout_similarity_cvt', 'readout_location_distance_cvt']
+[12-09 09:30:22]   drift 0.25 BCM 94/100 (0.940)  COV 0/100 (0.030)  HEBB 1/100 (0.047)  NONE 0/100 (0.030)  COVHEBB 3/100 (0.076)   bar NOT met
+[12-09 09:30:22]   drift 0.5  BCM 100/100 (1.000)  COV 0/100 (0.030)  HEBB 1/100 (0.047)  NONE 0/100 (0.030)  COVHEBB 0/100 (0.030)   bar met
+[12-09 09:36:21]   real counts: (a) BCM 0.0852 p 6.1e-76 True; (b) folds 5 True; (d) beyond COV 0.0729 p 1.5e-46 True; (e) beyond HEBB 0.0553 p 9.7e-30 True; (f) 0.0757 p 2.3e-48 True; (g) 0.0757 p 2e-48 True -> GO
+[12-09 09:50:35] == ccfilter: 2079959 pairs, 749 presynaptic cells, covariates ['in_silico_sig_corr_cvt', 'readout_similarity_cvt', 'readout_location_distance_cvt']
+[12-09 11:19:12]   drift 0.25 BCM 100/100 (1.000)  COV 0/100 (0.030)  HEBB 1/100 (0.047)  NONE 0/100 (0.030)  COVHEBB 1/100 (0.047)   bar met
+[12-09 11:19:12]   drift 0.5  BCM 100/100 (1.000)  COV 0/100 (0.030)  HEBB 0/100 (0.030)  NONE 0/100 (0.030)  COVHEBB 0/100 (0.030)   bar met
+[12-09 11:22:34]   real counts: (a) BCM 0.0962 p 4.2e-75 True; (b) folds 5 True; (d) beyond COV 0.0633 p 1e-25 True; (e) beyond HEBB 0.0636 p 2.3e-29 True; (f) 0.0654 p 5.6e-26 True; (g) 0.0654 p 5.5e-26 True -> GO
+[12-09 11:27:40] == half1: 2597228 pairs, 749 presynaptic cells, covariates ['in_silico_sig_corr_cvt', 'readout_similarity_cvt', 'readout_location_distance_cvt']
+[12-09 13:24:26]   drift 0.25 BCM 100/100 (1.000)  COV 1/100 (0.047)  HEBB 0/100 (0.030)  NONE 1/100 (0.047)  COVHEBB 1/100 (0.047)   bar met
+[12-09 13:24:26]   drift 0.5  BCM 100/100 (1.000)  COV 0/100 (0.030)  HEBB 0/100 (0.030)  NONE 0/100 (0.030)  COVHEBB 0/100 (0.030)   bar met
+[12-09 13:31:43]   real counts: (a) BCM 0.0842 p 4.1e-80 True; (b) folds 5 True; (d) beyond COV 0.0570 p 6.8e-28 True; (e) beyond HEBB 0.0481 p 9.4e-23 True; (f) 0.0607 p 8.6e-30 True; (g) 0.0607 p 7.9e-30 True -> GO
+[12-09 13:41:59] == half2: 2597228 pairs, 749 presynaptic cells, covariates ['in_silico_sig_corr_cvt', 'readout_similarity_cvt', 'readout_location_distance_cvt']
+[12-09 16:08:33]   drift 0.25 BCM 100/100 (1.000)  COV 1/100 (0.047)  HEBB 2/100 (0.062)  NONE 0/100 (0.030)  COVHEBB 0/100 (0.030)   bar NOT met
+[12-09 16:08:33]   drift 0.5  BCM 100/100 (1.000)  COV 0/100 (0.030)  HEBB 0/100 (0.030)  NONE 0/100 (0.030)  COVHEBB 0/100 (0.030)   bar met
+[12-09 16:18:55]   real counts: (a) BCM 0.0805 p 6.1e-73 True; (b) folds 5 True; (d) beyond COV 0.0579 p 2.3e-28 True; (e) beyond HEBB 0.0525 p 4.7e-27 True; (f) 0.0609 p 1.2e-29 True; (g) 0.0608 p 1.3e-29 True -> GO
+[12-09 16:43:33] == sigcorr_only: 2597228 pairs, 749 presynaptic cells, covariates ['in_silico_sig_corr_cvt']
+[12-09 19:14:23]   drift 0.25 BCM 100/100 (1.000)  COV 0/100 (0.030)  HEBB 1/100 (0.047)  NONE 0/100 (0.030)  COVHEBB 1/100 (0.047)   bar met
+[12-09 19:14:23]   drift 0.5  BCM 100/100 (1.000)  COV 0/100 (0.030)  HEBB 1/100 (0.047)  NONE 0/100 (0.030)  COVHEBB 0/100 (0.030)   bar met
+[12-09 19:23:22]   real counts: (a) BCM 0.1000 p 1.3e-99 True; (b) folds 5 True; (d) beyond COV 0.0629 p 4.3e-31 True; (e) beyond HEBB 0.0616 p 8.9e-34 True; (f) 0.0650 p 1.5e-31 True; (g) 0.0650 p 1.4e-31 True -> GO
+[12-09 19:23:22] NATC ROBUST DONE (6 of 6 variants: real GO; identifiability met at 0.25 and 0.5 in 3)

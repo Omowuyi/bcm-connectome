@@ -1,0 +1,15 @@
+{
+ "pre_nucleus": 154704,
+ "post_nucleus": 164504,
+ "pre_root": 864691136034271675,
+ "post_root": 864691135472952114,
+ "table_n_synapses": 3,
+ "table_dend_len_nm": 170652.81158224933,
+ "recomputed_dend_len_nm": 170652.81158224933,
+ "synapses_between": 3,
+ "synapses_counted": 3,
+ "axon_vertices": 6843,
+ "dendrite_vertices": 10923,
+ "proximal_dendrite_vertices": 201,
+ "version": 1926
+}

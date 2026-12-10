@@ -1,0 +1,12 @@
+[12-09 12:22:35] robustness start (seed 20261209): table /home/omowuyi/natc_confirm/pairs, 2597272 pairs; variants ['exc_only', 'exc_only_cotravel']; 100 cortices per rule at drifts 0.25 and 0.5; 16 processes
+[12-09 12:22:37]   exc_only: 2576793 of 2597272 pairs have an excitatory postsynaptic cell
+[12-09 12:47:14] == exc_only: 2576751 pairs, 749 presynaptic cells, covariates ['in_silico_sig_corr_cvt', 'readout_similarity_cvt', 'readout_location_distance_cvt']
+[12-09 17:15:02]   drift 0.25 BCM 100/100 (1.000)  COV 2/100 (0.062)  HEBB 0/100 (0.030)  NONE 1/100 (0.047)  COVHEBB 0/100 (0.030)   bar NOT met
+[12-09 17:15:02]   drift 0.5  BCM 100/100 (1.000)  COV 0/100 (0.030)  HEBB 0/100 (0.030)  NONE 1/100 (0.047)  COVHEBB 0/100 (0.030)   bar met
+[12-09 17:27:28]   real counts: (a) BCM 0.0959 p 2.9e-91 True; (b) folds 5 True; (d) beyond COV 0.0652 p 5.4e-33 True; (e) beyond HEBB 0.0625 p 1.6e-34 True; (f) 0.0665 p 1.3e-32 True; (g) 0.0665 p 1.1e-32 True -> GO
+[12-09 17:27:30]   exc_only_cotravel: 2576793 of 2597272 pairs have an excitatory postsynaptic cell
+[12-09 18:00:32] == exc_only_cotravel: 2576751 pairs, 749 presynaptic cells; the geometric test
+[12-09 19:29:11]   drift 0.25 BCM 100/100 (1.000)  COV 0/100 (0.030)  HEBB 0/100 (0.030)  NONE 0/100 (0.030)  COVHEBB 0/100 (0.030)   bar met
+[12-09 19:29:11]   drift 0.5  BCM 100/100 (1.000)  COV 0/100 (0.030)  HEBB 0/100 (0.030)  NONE 0/100 (0.030)  COVHEBB 0/100 (0.030)   bar met
+[12-09 19:31:38]   real counts: (a) BCM -0.0300 p 9e-274 False; (b) folds 5 True; (d) beyond COV -0.0220 p 1.8e-115 False; (e) beyond HEBB -0.0245 p 3.6e-161 False; (f) -0.0278 p 7.1e-176 False; (g) -0.0278 p 8.9e-176 False -> NO GO
+[12-09 19:31:38] NATC ROBUST DONE (1 of 2 variants: real GO; identifiability met at 0.25 and 0.5 in 1)

@@ -1,0 +1,47 @@
+# NMI / NeurIPS candidates | first-author surname | year | bibliographic query
+fusi2007 | Fusi | 2007 | Fusi Abbott Limits on the memory storage capacity of bounded synapses Nature Neuroscience
+benna2016 | Benna | 2016 | Benna Fusi Computational principles of synaptic memory consolidation Nature Neuroscience
+amit1994 | Amit | 1994 | Amit Fusi Learning in neural networks with material synapses Neural Computation
+fusi2005 | Fusi | 2005 | Fusi Drew Abbott Cascade models of synaptically stored memories Neuron
+hopfield1982 | Hopfield | 1982 | Hopfield Neural networks and physical systems with emergent collective computational abilities PNAS
+gardner1988 | Gardner | 1988 | Gardner The space of interactions in neural network models Journal of Physics A
+lahiri2013 | Lahiri | 2013 | Lahiri Ganguli A memory frontier for complex synapses Advances in Neural Information Processing Systems
+bellec2020 | Bellec | 2020 | Bellec Scherr Subramoney Hajek Salaj Legenstein Maass A solution to the learning dilemma for recurrent networks of spiking neurons Nature Communications
+murray2019 | Murray | 2019 | Murray Local online learning in recurrent networks with random feedback eLife
+marschall2020 | Marschall | 2020 | Marschall Cho Savin A unified framework of online learning algorithms for training recurrent neural networks Journal of Machine Learning Research
+williams1989 | Williams | 1989 | Williams Zipser A learning algorithm for continually running fully recurrent neural networks Neural Computation
+tallec2018 | Tallec | 2018 | Tallec Ollivier Unbiased online recurrent optimization International Conference on Learning Representations
+zenke2018 | Zenke | 2018 | Zenke Ganguli SuperSpike: supervised learning in multilayer spiking neural networks Neural Computation
+bengio1994 | Bengio | 1994 | Bengio Simard Frasconi Learning long-term dependencies with gradient descent is difficult IEEE Transactions on Neural Networks
+hochreiter1997 | Hochreiter | 1997 | Hochreiter Schmidhuber Long short-term memory Neural Computation
+miconi2018 | Miconi | 2018 | Miconi Stanley Clune Differentiable plasticity: training plastic neural networks with backpropagation International Conference on Machine Learning
+ba2016 | Ba | 2016 | Ba Hinton Mnih Leibo Ionescu Using fast weights to attend to the recent past Advances in Neural Information Processing Systems
+schmidhuber1992 | Schmidhuber | 1992 | Schmidhuber Learning to control fast-weight memories: an alternative to dynamic recurrent networks Neural Computation
+wang2018 | Wang | 2018 | Wang Kurth-Nelson Kumaran Tirumala Soyer Leibo Hassabis Botvinick Prefrontal cortex as a meta-reinforcement learning system Nature Neuroscience
+hattori2023 | Hattori | 2023 | Hattori Hedrick Jude Meta-reinforcement learning via orbitofrontal cortex Nature Neuroscience
+daw2011 | Daw | 2011 | Daw Gershman Seymour Dayan Dolan Model-based influences on humans' choices and striatal prediction errors Neuron
+miller2017 | Miller | 2017 | Miller Botvinick Brody Dorsal hippocampus contributes to model-based planning Nature Neuroscience
+akam2015 | Akam | 2015 | Akam Costa Dayan Simple plans or sophisticated habits? State, transition and learning interactions in the two-step task PLoS Computational Biology
+harlow1949 | Harlow | 1949 | Harlow The formation of learning sets Psychological Review
+davies2018 | Davies | 2018 | Davies Srinivasa Lin Loihi: a neuromorphic manycore processor with on-chip learning IEEE Micro
+merolla2014 | Merolla | 2014 | Merolla Arthur Alvarez-Icaza A million spiking-neuron integrated circuit with a scalable communication network and interface Science
+furber2014 | Furber | 2014 | Furber Galluppi Temple Plana The SpiNNaker project Proceedings of the IEEE
+pei2019 | Pei | 2019 | Pei Deng Song Towards artificial general intelligence with hybrid Tianjic chip architecture Nature
+pehle2022 | Pehle | 2022 | Pehle Billaudelle Cramer The BrainScaleS-2 accelerated neuromorphic system with hybrid plasticity Frontiers in Neuroscience
+frenkel2019 | Frenkel | 2019 | Frenkel Lefebvre Legat Bol A 0.086-mm² 12.7-pJ/SOP 64k-synapse 256-neuron online-learning digital spiking neuromorphic processor in 28-nm CMOS IEEE Transactions on Biomedical Circuits and Systems
+schuman2022 | Schuman | 2022 | Schuman Kulkarni Parsa Mitchell Date Kay Opportunities for neuromorphic computing algorithms and applications Nature Computational Science
+mehonic2022 | Mehonic | 2022 | Mehonic Kenyon Brain-inspired computing needs a master plan Nature
+neftci2019 | Neftci | 2019 | Neftci Mostafa Zenke Surrogate gradient learning in spiking neural networks IEEE Signal Processing Magazine
+gerstner2018 | Gerstner | 2018 | Gerstner Lehmann Liakoni Corneil Brea Eligibility traces and plasticity on behavioral time scales: experimental support of neoHebbian three-factor learning rules Frontiers in Neural Circuits
+fremaux2016 | Frémaux | 2016 | Frémaux Gerstner Neuromodulated spike-timing-dependent plasticity, and theory of three-factor learning rules Frontiers in Neural Circuits
+izhikevich2007 | Izhikevich | 2007 | Izhikevich Solving the distal reward problem through linkage of STDP and dopamine signaling Cerebral Cortex
+lillicrap2020 | Lillicrap | 2020 | Lillicrap Santoro Marris Akerman Hinton Backpropagation and the brain Nature Reviews Neuroscience
+richards2019 | Richards | 2019 | Richards Lillicrap Beaudoin A deep learning framework for neuroscience Nature Neuroscience
+finn2017 | Finn | 2017 | Finn Abbeel Levine Model-agnostic meta-learning for fast adaptation of deep networks International Conference on Machine Learning
+duan2016 | Duan | 2016 | Duan Schulman Chen Bartlett Sutskever Abbeel RL²: fast reinforcement learning via slow reinforcement learning arXiv
+schlag2021 | Schlag | 2021 | Schlag Irie Schmidhuber Linear transformers are secretly fast weight programmers International Conference on Machine Learning
+irie2021 | Irie | 2021 | Irie Schlag Csordás Schmidhuber Going beyond linear transformers with recurrent fast weight programmers Advances in Neural Information Processing Systems
+kaplanis2018 | Kaplanis | 2018 | Kaplanis Shanahan Clopath Continual reinforcement learning with complex synapses International Conference on Machine Learning
+zenke2017cl | Zenke | 2017 | Zenke Poole Ganguli Continual learning through synaptic intelligence International Conference on Machine Learning
+kirkpatrick2017 | Kirkpatrick | 2017 | Kirkpatrick Pascanu Rabinowitz Overcoming catastrophic forgetting in neural networks PNAS
+poggio1990 | Poggio | 1990 | Poggio Girosi Networks for approximation and learning Proceedings of the IEEE

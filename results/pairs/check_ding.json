@@ -1,0 +1,47 @@
+{
+ "189149": {
+  "our_pairs": 4046,
+  "their_pairs_in_our_post_set": 12843,
+  "common": 4046,
+  "jaccard": 0.31503542785953437,
+  "dend_len_ratio_median": 1125904.9910221049,
+  "dend_len_spearman": 0.6640727461570827,
+  "n_synapses_equal_share": 0.9913494809688581
+ },
+ "222998": {
+  "our_pairs": 5138,
+  "their_pairs_in_our_post_set": 12845,
+  "common": 5137,
+  "jaccard": 0.39989101665888216,
+  "dend_len_ratio_median": 1143501.3839824228,
+  "dend_len_spearman": 0.629710072506378,
+  "n_synapses_equal_share": 0.9941600155732918
+ },
+ "223037": {
+  "our_pairs": 4040,
+  "their_pairs_in_our_post_set": 12842,
+  "common": 4040,
+  "jaccard": 0.31459274256346365,
+  "dend_len_ratio_median": 1131278.027362479,
+  "dend_len_spearman": 0.6628105859861203,
+  "n_synapses_equal_share": 0.9938118811881188
+ },
+ "224565": {
+  "our_pairs": 1437,
+  "their_pairs_in_our_post_set": 12840,
+  "common": 1437,
+  "jaccard": 0.11191588785046729,
+  "dend_len_ratio_median": 1153940.0006656183,
+  "dend_len_spearman": 0.5853354498006859,
+  "n_synapses_equal_share": 0.9944328462073765
+ },
+ "225498": {
+  "our_pairs": 3301,
+  "their_pairs_in_our_post_set": 8817,
+  "common": 3296,
+  "jaccard": 0.3736114259805033,
+  "dend_len_ratio_median": 1152681.3481448325,
+  "dend_len_spearman": 0.673749271907791,
+  "n_synapses_equal_share": 0.9942354368932039
+ }
+}

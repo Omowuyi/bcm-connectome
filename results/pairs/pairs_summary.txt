@@ -1,0 +1,80 @@
+Ding et al. node table: 12894 rows, columns ['nucleus_id', 'brain_area', 'proofread_status', 'nucleus_x', 'nucleus_y', 'nucleus_z', 'hva', 'layer', 'cc_max_cvt', 'cc_abs_cvt', 'cc_norm_cvt', 'animal_id', 'scan_session', 'scan_idx', 'unit_id', 'gosi_cvt_monet_full', 'osi_cvt_monet_full', 'pref_ori_cvt_monet_full', 'gosi_iv', 'osi_iv', 'pref_ori_iv', 'position_stim_cvt', 'sta_mu_comb', 'readout_cvt', 'in_silico_resp', 'in_vivo_mean_resp']
+Ding et al. edge table: 1693276 rows, columns ['pre_nucleus_id', 'post_nucleus_id', 'synapse_size', 'in_silico_sig_corr_cvt', 'readout_similarity_cvt', 'readout_location_distance_cvt', 'in_vivo_sig_corr', 'readout_location_distance_sta', 'delta_ori_cvt_monet_full', 'delta_ori_iv', 'pre_hva', 'pre_layer', 'post_hva', 'post_layer', 'mean_synapse_size', 'n_synapses', 'axon_len', 'dend_len', 'population', 'pre_hva_layer', 'post_hva_layer', 'proj_hva', 'proj_hva_layer']
+readout weight vectors (512-d) in the node table: readout_cvt
+datastack minnie65_public version 1926; synapse table synapses_pni_2; nucleus table nucleus_detection_v0
+new axons (axon-proofread, response, not Ding et al.'s): 750; candidate postsynaptic cells (every response cell with one nucleus and a root): 12863
+digital-twin table digital_twin_properties_bcm_coreg_apl_vess_fwd: 40746 rows; readout locations known for 26015 cells so far
+digital-twin table digital_twin_properties_bcm_coreg_auto_phase3_fwd_v2: 40562 rows; readout locations known for 29059 cells so far
+digital-twin table digital_twin_properties_bcm_coreg_v4: 15780 rows; readout locations known for 29487 cells so far
+  first skeleton fetched (cell 154704: cached); downloading the rest with 8 workers
+  skeletons: 500 of 13618 (0 failed so far)
+  skeletons: 1000 of 13618 (0 failed so far)
+  skeletons: 1500 of 13618 (0 failed so far)
+  skeletons: 2000 of 13618 (0 failed so far)
+  skeletons: 2500 of 13618 (0 failed so far)
+  skeletons: 3000 of 13618 (0 failed so far)
+  skeletons: 3500 of 13618 (0 failed so far)
+  skeletons: 4000 of 13618 (0 failed so far)
+  skeletons: 4500 of 13618 (0 failed so far)
+  skeletons: 5000 of 13618 (0 failed so far)
+  skeletons: 5500 of 13618 (0 failed so far)
+  skeletons: 6000 of 13618 (0 failed so far)
+  skeletons: 6500 of 13618 (0 failed so far)
+  skeletons: 7000 of 13618 (0 failed so far)
+  skeletons: 7500 of 13618 (0 failed so far)
+  skeletons: 8000 of 13618 (0 failed so far)
+  skeletons: 8500 of 13618 (0 failed so far)
+  skeletons: 9000 of 13618 (0 failed so far)
+  skeletons: 9500 of 13618 (0 failed so far)
+  skeletons: 10000 of 13618 (0 failed so far)
+  skeletons: 10500 of 13618 (0 failed so far)
+  skeletons: 11000 of 13618 (0 failed so far)
+  skeletons: 11500 of 13618 (0 failed so far)
+  skeletons: 12000 of 13618 (0 failed so far)
+  skeletons: 12500 of 13618 (0 failed so far)
+  skeletons: 13000 of 13618 (0 failed so far)
+  skeletons: 13500 of 13618 (0 failed so far)
+  skeletons: 13618 of 13618 (0 failed so far)
+skeletons: 13618 available, 0 missing (listed in pairs_summary.json)
+  proximities: dendrite chunk 1 of 33; ADP pairs so far 39719
+  proximities: dendrite chunk 2 of 33; ADP pairs so far 110017
+  proximities: dendrite chunk 3 of 33; ADP pairs so far 202470
+  proximities: dendrite chunk 4 of 33; ADP pairs so far 312462
+  proximities: dendrite chunk 5 of 33; ADP pairs so far 433692
+  proximities: dendrite chunk 6 of 33; ADP pairs so far 557414
+  proximities: dendrite chunk 7 of 33; ADP pairs so far 704462
+  proximities: dendrite chunk 8 of 33; ADP pairs so far 841435
+  proximities: dendrite chunk 9 of 33; ADP pairs so far 982055
+  proximities: dendrite chunk 10 of 33; ADP pairs so far 1143075
+  proximities: dendrite chunk 11 of 33; ADP pairs so far 1258303
+  proximities: dendrite chunk 12 of 33; ADP pairs so far 1386810
+  proximities: dendrite chunk 13 of 33; ADP pairs so far 1511163
+  proximities: dendrite chunk 14 of 33; ADP pairs so far 1610742
+  proximities: dendrite chunk 15 of 33; ADP pairs so far 1717593
+  proximities: dendrite chunk 16 of 33; ADP pairs so far 1816839
+  proximities: dendrite chunk 17 of 33; ADP pairs so far 1888399
+  proximities: dendrite chunk 18 of 33; ADP pairs so far 1987534
+  proximities: dendrite chunk 19 of 33; ADP pairs so far 2040506
+  proximities: dendrite chunk 20 of 33; ADP pairs so far 2098609
+  proximities: dendrite chunk 21 of 33; ADP pairs so far 2177215
+  proximities: dendrite chunk 22 of 33; ADP pairs so far 2217895
+  proximities: dendrite chunk 23 of 33; ADP pairs so far 2272522
+  proximities: dendrite chunk 24 of 33; ADP pairs so far 2322026
+  proximities: dendrite chunk 25 of 33; ADP pairs so far 2363712
+  proximities: dendrite chunk 26 of 33; ADP pairs so far 2413451
+  proximities: dendrite chunk 27 of 33; ADP pairs so far 2454417
+  proximities: dendrite chunk 28 of 33; ADP pairs so far 2498623
+  proximities: dendrite chunk 29 of 33; ADP pairs so far 2542040
+  proximities: dendrite chunk 30 of 33; ADP pairs so far 2569396
+  proximities: dendrite chunk 31 of 33; ADP pairs so far 2597631
+  proximities: dendrite chunk 32 of 33; ADP pairs so far 2613752
+  proximities: dendrite chunk 33 of 33; ADP pairs so far 2615234
+synapses of the axons: 518666; counted within 3000 nm of a proximity: 90465; connected ADP pairs 81783
+new-axon table: 2597272 ADP pairs from 749 axons onto 12861 cells; connected 81277; synapses 89896; readout location for 2597272 pairs
+for comparison, Ding et al.: 1693276 pairs from 148 axons, connected 8128
+  check against Ding et al., axon 189149: {'our_pairs': 4046, 'their_pairs_in_our_post_set': 12843, 'common': 4046, 'jaccard': 0.31503542785953437, 'dend_len_ratio_median': 1125904.9910221049, 'dend_len_spearman': 0.6640727461570827, 'n_synapses_equal_share': 0.9913494809688581}
+  check against Ding et al., axon 222998: {'our_pairs': 5138, 'their_pairs_in_our_post_set': 12845, 'common': 5137, 'jaccard': 0.39989101665888216, 'dend_len_ratio_median': 1143501.3839824228, 'dend_len_spearman': 0.629710072506378, 'n_synapses_equal_share': 0.9941600155732918}
+  check against Ding et al., axon 223037: {'our_pairs': 4040, 'their_pairs_in_our_post_set': 12842, 'common': 4040, 'jaccard': 0.31459274256346365, 'dend_len_ratio_median': 1131278.027362479, 'dend_len_spearman': 0.6628105859861203, 'n_synapses_equal_share': 0.9938118811881188}
+  check against Ding et al., axon 224565: {'our_pairs': 1437, 'their_pairs_in_our_post_set': 12840, 'common': 1437, 'jaccard': 0.11191588785046729, 'dend_len_ratio_median': 1153940.0006656183, 'dend_len_spearman': 0.5853354498006859, 'n_synapses_equal_share': 0.9944328462073765}
+  check against Ding et al., axon 225498: {'our_pairs': 3301, 'their_pairs_in_our_post_set': 8817, 'common': 3296, 'jaccard': 0.3736114259805033, 'dend_len_ratio_median': 1152681.3481448325, 'dend_len_spearman': 0.673749271907791, 'n_synapses_equal_share': 0.9942354368932039}
+NATC PAIRS DONE

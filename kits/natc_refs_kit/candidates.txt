@@ -1,0 +1,196 @@
+# key | first-author surname | year | bibliographic query
+pfister2006 | Pfister | 2006 | Pfister Gerstner Triplets of spikes in a model of spike timing-dependent plasticity Journal of Neuroscience
+gjorgjieva2011 | Gjorgjieva | 2011 | Gjorgjieva Clopath Audet Pfister A triplet spike-timing-dependent plasticity model generalizes the Bienenstock-Cooper-Munro rule to higher-order spatiotemporal correlations PNAS
+intrator1992 | Intrator | 1992 | Intrator Cooper Objective function formulation of the BCM theory of visual cortical plasticity: statistical connections, stability conditions Neural Networks
+shouval2002 | Shouval | 2002 | Shouval Bear Cooper A unified model of NMDA receptor-dependent bidirectional synaptic plasticity PNAS
+toyoizumi2014 | Toyoizumi | 2014 | Toyoizumi Kaneko Stryker Miller Modeling the dynamic interaction of Hebbian and homeostatic plasticity Neuron
+zenke2017 | Zenke | 2017 | Zenke Gerstner Hebbian plasticity requires compensatory processes on multiple timescales Philosophical Transactions B
+turrigiano2008 | Turrigiano | 2008 | Turrigiano The self-tuning neuron: synaptic scaling of excitatory synapses Cell
+keck2017 | Keck | 2017 | Keck Toyoizumi Chen Doiron Feldman Fox Gerstner Haydon Hübener Lee Lisman Rose Sengpiel Stellwagen Stryker Turrigiano van Rossum Integrating Hebbian and homeostatic plasticity: the current state of the field and future research directions Philosophical Transactions B
+cossell2015 | Cossell | 2015 | Cossell Iacaruso Muir Houlton Sader Ko Hofer Mrsic-Flogel Functional organization of excitatory synaptic strength in primary visual cortex Nature
+bosking1997 | Bosking | 1997 | Bosking Zhang Schofield Fitzpatrick Orientation selectivity and the arrangement of horizontal connections in tree shrew striate cortex Journal of Neuroscience
+holtmaat2009 | Holtmaat | 2009 | Holtmaat Svoboda Experience-dependent structural synaptic plasticity in the mammalian brain Nature Reviews Neuroscience
+trachtenberg2002 | Trachtenberg | 2002 | Trachtenberg Chen Knott Feng Sanes Welker Svoboda Long-term in vivo imaging of experience-dependent synaptic plasticity in adult cortex Nature
+stepanyants2002 | Stepanyants | 2002 | Stepanyants Hof Chklovskii Geometry and structural plasticity of synaptic connectivity Neuron
+peters1976 | Peters | 1976 | Peters Feldman The projection of the lateral geniculate nucleus to area 17 of the rat cerebral cortex. I. General description Journal of Neurocytology
+rees2017 | Rees | 2017 | Rees Moradi Ascoli Weighing the evidence in Peters' rule: does neuronal morphology predict connectivity? Trends in Neurosciences
+kasthuri2015 | Kasthuri | 2015 | Kasthuri Hayworth Berger Schalek Saturated reconstruction of a volume of neocortex Cell
+schmidt2017 | Schmidt | 2017 | Schmidt Gour Straehle Boergens Brecht Helmstaedter Axonal synapse sorting in medial entorhinal cortex Nature
+motta2019 | Motta | 2019 | Motta Berning Boergens Staffler Beining Loomba Hennig Wissler Helmstaedter Dense connectomic reconstruction in layer 4 of the somatosensory cortex Science
+schneidermizell2025 | Schneider-Mizell | 2025 | Schneider-Mizell Inhibitory specificity from a connectomic census of mouse visual cortex Nature
+frenkel2004 | Frenkel | 2004 | Frenkel Bear How monocular deprivation shifts ocular dominance in visual cortex of young mice Neuron
+cooke2010 | Cooke | 2010 | Cooke Bear Visual experience induces long-term potentiation in the primary visual cortex Journal of Neuroscience
+lisman1989 | Lisman | 1989 | Lisman A mechanism for the Hebb and the anti-Hebb processes underlying learning and memory PNAS
+artola1990 | Artola | 1990 | Artola Bröcher Singer Different voltage-dependent thresholds for inducing long-term depression and long-term potentiation in slices of rat visual cortex Nature
+dudek1992 | Dudek | 1992 | Dudek Bear Homosynaptic long-term depression in area CA1 of hippocampus and effects of N-methyl-D-aspartate receptor blockade PNAS
+mulkey1992 | Mulkey | 1992 | Mulkey Malenka Mechanisms underlying induction of homosynaptic long-term depression in area CA1 of the hippocampus Neuron
+markram1997 | Markram | 1997 | Markram Lübke Frotscher Sakmann Regulation of synaptic efficacy by coincidence of postsynaptic APs and EPSPs Science
+bi1998 | Bi | 1998 | Bi Poo Synaptic modifications in cultured hippocampal neurons: dependence on spike timing, synaptic strength, and postsynaptic cell type Journal of Neuroscience
+sjostrom2001 | Sjöström | 2001 | Sjöström Turrigiano Nelson Rate, timing, and cooperativity jointly determine cortical synaptic plasticity Neuron
+izhikevich2003 | Izhikevich | 2003 | Izhikevich Desai Relating STDP to BCM Neural Computation
+yger2015 | Yger | 2015 | Yger Gilson Models of metaplasticity: a review of concepts Frontiers in Computational Neuroscience
+chklovskii2004 | Chklovskii | 2004 | Chklovskii Mel Svoboda Cortical rewiring and information storage Nature
+hubel1962 | Hubel | 1962 | Hubel Wiesel Receptive fields, binocular interaction and functional architecture in the cat's visual cortex Journal of Physiology
+oja1982 | Oja | 1982 | Oja A simplified neuron model as a principal component analyzer Journal of Mathematical Biology
+miller1994 | Miller | 1994 | Miller MacKay The role of constraints in Hebbian learning Neural Computation
+vondermalsburg1973 | von der Malsburg | 1973 | von der Malsburg Self-organization of orientation sensitive cells in the striate cortex Kybernetik
+linsker1986 | Linsker | 1986 | Linsker From basic network principles to neural architecture: emergence of spatial-opponent cells PNAS
+song2005 | Song | 2005 | Song Sjöström Reigl Nelson Chklovskii Highly nonrandom features of synaptic connectivity in local cortical circuits PLoS Biology
+perin2011 | Perin | 2011 | Perin Berger Markram A synaptic organizing principle for cortical neuronal groups PNAS
+nelder1972 | Nelder | 1972 | Nelder Wedderburn Generalized linear models Journal of the Royal Statistical Society Series A
+hausman1984 | Hausman | 1984 | Hausman Hall Griliches Econometric models for count data with an application to the patents-R&D relationship Econometrica
+wooldridge1999 | Wooldridge | 1999 | Wooldridge Distribution-free estimation of some nonlinear panel data models Journal of Econometrics
+white1980 | White | 1980 | White A heteroskedasticity-consistent covariance matrix estimator and a direct test for heteroskedasticity Econometrica
+liang1986 | Liang | 1986 | Liang Zeger Longitudinal data analysis using generalized linear models Biometrika
+friedman1991 | Friedman | 1991 | Friedman Multivariate adaptive regression splines Annals of Statistics
+beasley2009 | Beasley | 2009 | Beasley Erickson Allison Rank-based inverse normal transformations are increasingly used, but are they merited? Behavior Genetics
+nosek2018 | Nosek | 2018 | Nosek Ebersole DeHaven Mellor The preregistration revolution PNAS
+munafo2017 | Munafò | 2017 | Munafò Nosek Bishop Button Chambers Percie du Sert Simonsohn Wagenmakers Ware Ioannidis A manifesto for reproducible science Nature Human Behaviour
+virtanen2020 | Virtanen | 2020 | Virtanen Gommers Oliphant SciPy 1.0: fundamental algorithms for scientific computing in Python Nature Methods
+harris2020 | Harris | 2020 | Harris Millman van der Walt Array programming with NumPy Nature
+hunter2007 | Hunter | 2007 | Hunter Matplotlib: a 2D graphics environment Computing in Science & Engineering
+bentley1975 | Bentley | 1975 | Bentley Multidimensional binary search trees used for associative searching Communications of the ACM
+efron1979 | Efron | 1979 | Efron Bootstrap methods: another look at the jackknife Annals of Statistics
+wilks1938 | Wilks | 1938 | Wilks The large-sample distribution of the likelihood ratio for testing composite hypotheses Annals of Mathematical Statistics
+abraham2008 | Abraham | 2008 | Abraham Metaplasticity: tuning synapses and networks for plasticity Nature Reviews Neuroscience
+hulme2013 | Hulme | 2013 | Hulme Jones Abraham Emerging roles of metaplasticity in behaviour and disease Trends in Neurosciences
+kirkwood1994 | Kirkwood | 1994 | Kirkwood Bear Homosynaptic long-term depression in the visual cortex Journal of Neuroscience
+rittenhouse1999 | Rittenhouse | 1999 | Rittenhouse Shouval Paradiso Bear Monocular deprivation induces homosynaptic long-term depression in visual cortex Nature
+heynen2003 | Heynen | 2003 | Heynen Yoon Liu Chung Huganir Bear Molecular mechanism for loss of visual cortical responsiveness following brief monocular deprivation Nature Neuroscience
+smith2009 | Smith | 2009 | Smith Heynen Bear Bidirectional synaptic mechanisms of ocular dominance plasticity in visual cortex Philosophical Transactions B
+lefort2009 | Lefort | 2009 | Lefort Tomm Floyd Sarria Petersen The excitatory neuronal network of the C2 barrel column in mouse primary somatosensory cortex Neuron
+litwinkumar2014 | Litwin-Kumar | 2014 | Litwin-Kumar Doiron Formation and maintenance of neuronal assemblies through synaptic plasticity Nature Communications
+clopath2010 | Clopath | 2010 | Clopath Büsing Vasilaki Gerstner Connectivity reflects coding: a model of voltage-based STDP with homeostasis Nature Neuroscience
+iacaruso2017 | Iacaruso | 2017 | Iacaruso Gasler Hofer Synaptic organization of visual space in primary visual cortex Nature
+rossi2020 | Rossi | 2020 | Rossi Harris Carandini Spatial connectivity matches direction selectivity in visual cortex Nature
+wertz2015 | Wertz | 2015 | Wertz Trenholm Yonehara Single-cell-initiated monosynaptic tracing reveals layer-specific cortical network modules Science
+scholl2021 | Scholl | 2021 | Scholl Thomas Ryan Kamasawa Fitzpatrick Cortical response selectivity derives from strength in numbers of synapses Nature
+harris2013 | Harris | 2013 | Harris Mrsic-Flogel Cortical connectivity and sensory coding Nature
+mongillo2017 | Mongillo | 2017 | Mongillo Rumpel Loewenstein Intrinsic volatility of synaptic connections — a challenge to the synaptic trace theory of memory Current Opinion in Neurobiology
+dvorkin2016 | Dvorkin | 2016 | Dvorkin Ziv Relative contributions of specific activity histories and spontaneous processes to size remodeling of glutamatergic synapses PLoS Biology
+holtmaat2005 | Holtmaat | 2005 | Holtmaat Trachtenberg Wilbrecht Shepherd Zhang Knott Svoboda Transient and persistent dendritic spines in the neocortex in vivo Neuron
+knott2006 | Knott | 2006 | Knott Holtmaat Wilbrecht Welker Svoboda Spine growth precedes synapse formation in the adult neocortex in vivo Nature Neuroscience
+bartol2015 | Bartol | 2015 | Bartol Bromer Kinney Chirillo Bourne Harris Sejnowski Nanoconnectomic upper bound on the variability of synaptic plasticity eLife
+dorkenwald2022 | Dorkenwald | 2022 | Dorkenwald Turner Macrina Lee Binary and analog variation of synapses between cortical pyramidal neurons eLife
+loewenstein2011 | Loewenstein | 2011 | Loewenstein Kuras Rumpel Multiplicative dynamics underlie the emergence of the log-normal distribution of spine sizes in the neocortex in vivo Journal of Neuroscience
+buzsaki2014 | Buzsáki | 2014 | Buzsáki Mizuseki The log-dynamic brain: how skewed distributions affect network operations Nature Reviews Neuroscience
+kasai2003 | Kasai | 2003 | Kasai Matsuzaki Noguchi Yasumatsu Nakahara Structure-stability-function relationships of dendritic spines Trends in Neurosciences
+bhatt2009 | Bhatt | 2009 | Bhatt Zhang Gan Dendritic spine dynamics Annual Review of Physiology
+fauth2015 | Fauth | 2015 | Fauth Wörgötter Tetzlaff The formation of multi-synaptic connections by the interaction of synaptic and structural plasticity and their functional consequences PLoS Computational Biology
+deger2018 | Deger | 2018 | Deger Seeholzer Gerstner Multicontact co-operativity in spine-timing-dependent structural plasticity stabilizes networks Cerebral Cortex
+toyoizumi2005 | Toyoizumi | 2005 | Toyoizumi Pfister Aihara Gerstner Generalized Bienenstock-Cooper-Munro rule for spiking neurons that maximizes information transmission PNAS
+blais1998 | Blais | 1998 | Blais Intrator Shouval Cooper Receptive field formation in natural scene environments: comparison of single-cell learning rules Neural Computation
+law1994 | Law | 1994 | Law Cooper Formation of receptive fields in realistic visual environments according to the Bienenstock, Cooper, and Munro (BCM) theory PNAS
+castellani2001 | Castellani | 2001 | Castellani Quinlan Cooper Shouval A biophysical model of bidirectional synaptic plasticity: dependence on AMPA and NMDA receptors PNAS
+bear1987 | Bear | 1987 | Bear Cooper Ebner A physiological basis for a theory of synapse modification Science
+bear2003 | Bear | 2003 | Bear Bidirectional synaptic plasticity: from theory to reality Philosophical Transactions B
+wang1999 | Wang | 1999 | Wang Wagner Priming-induced shift in synaptic plasticity in the rat hippocampus Journal of Neurophysiology
+huang1992 | Huang | 1992 | Huang Colino Selig Malenka The influence of prior synaptic activity on the induction of long-term potentiation Science
+christie1992 | Christie | 1992 | Christie Abraham Priming of associative long-term depression in the dentate gyrus by theta frequency synaptic activity Neuron
+abraham2001 | Abraham | 2001 | Abraham Mason-Parker Bear Webb Tate Heterosynaptic metaplasticity in the hippocampus in vivo: a BCM-like mechanism PNAS
+keck2013 | Keck | 2013 | Keck Keller Jacobsen Eysel Bonhoeffer Hübener Synaptic scaling and homeostatic plasticity in the mouse visual cortex in vivo Neuron
+hengen2013 | Hengen | 2013 | Hengen Lambo Van Hooser Katz Turrigiano Firing rate homeostasis in visual cortex of freely behaving rodents Neuron
+hengen2016 | Hengen | 2016 | Hengen Torrado Pacheco McGregor Van Hooser Turrigiano Neuronal firing rate homeostasis is inhibited by sleep and promoted by wake Cell
+vogels2011 | Vogels | 2011 | Vogels Sprekeler Zenke Clopath Gerstner Inhibitory plasticity balances excitation and inhibition in sensory pathways and memory networks Science
+turrigiano1998 | Turrigiano | 1998 | Turrigiano Leslie Desai Rutherford Nelson Activity-dependent scaling of quantal amplitude in neocortical neurons Nature
+desai2002 | Desai | 2002 | Desai Cudmore Nelson Turrigiano Critical periods for experience-dependent synaptic scaling in visual cortex Nature Neuroscience
+lim2015 | Lim | 2015 | Lim McKee Woloszyn Amit Freedman Sheinberg Brunel Inferring learning rules from distributions of firing rates in cortical neurons Nature Neuroscience
+senn2001 | Senn | 2001 | Senn Markram Tsodyks An algorithm for modifying neurotransmitter release probability based on pre- and postsynaptic spike timing Neural Computation
+graupner2012 | Graupner | 2012 | Graupner Brunel Calcium-based plasticity model explains sensitivity of synaptic changes to spike pattern, rate, and dendritic location PNAS
+harris2015 | Harris | 2015 | Harris Shepherd The neocortical circuit: themes and variations Nature Neuroscience
+markram2015 | Markram | 2015 | Markram Muller Ramaswamy Reimann Reconstruction and simulation of neocortical microcircuitry Cell
+reimann2015 | Reimann | 2015 | Reimann King Muller Ramaswamy Markram An algorithm to predict the connectome of neural microcircuits Frontiers in Computational Neuroscience
+udvary2022 | Udvary | 2022 | Udvary Harth Macke Hege de Kock Sakmann Oberlaender The impact of neuron morphology on cortical network architecture Cell Reports
+mishchenko2010 | Mishchenko | 2010 | Mishchenko Hu Spacek Mendenhall Harris Chklovskii Ultrastructural analysis of hippocampal neuropil from the connectomics perspective Neuron
+elabbady2025 | Elabbady | 2025 | Elabbady Perisomatic ultrastructure efficiently classifies cells in mouse cortex Nature
+bae2025 | Bae | 2025 | MICrONS Consortium Bae Functional connectomics spanning multiple areas of mouse visual cortex Nature 2025
+dorkenwald2025cave | Dorkenwald | 2025 | Dorkenwald CAVE: Connectome Annotation Versioning Engine Nature Methods
+cooper2004 | Cooper | 2004 | Cooper Intrator Blais Shouval Theory of Cortical Plasticity World Scientific
+froemke2002 | Froemke | 2002 | Froemke Dan Spike-timing-dependent synaptic modification induced by natural spike trains Nature
+feldman2012 | Feldman | 2012 | Feldman The spike-timing dependence of plasticity Neuron
+gerstner1996 | Gerstner | 1996 | Gerstner Kempter van Hemmen Wagner A neuronal learning rule for sub-millisecond temporal coding Nature
+abbott2000 | Abbott | 2000 | Abbott Nelson Synaptic plasticity: taming the beast Nature Neuroscience
+kempter1999 | Kempter | 1999 | Kempter Gerstner van Hemmen Hebbian learning and spiking neurons Physical Review E
+# batch 2 | first-author surname | year | bibliographic query
+wiesel1963 | Wiesel | 1963 | Wiesel Hubel Single-cell responses in striate cortex of kittens deprived of vision in one eye Journal of Neurophysiology
+gordon1996 | Gordon | 1996 | Gordon Stryker Experience-dependent plasticity of binocular responses in the primary visual cortex of the mouse Journal of Neuroscience
+frenkel2006 | Frenkel | 2006 | Frenkel Sawtell Diogo Yoon Neve Bear Instructive effect of visual experience in mouse visual cortex Neuron
+kirkwood1993 | Kirkwood | 1993 | Kirkwood Dudek Gold Aizenman Bear Common forms of synaptic plasticity in the hippocampus and neocortex in vitro Science
+philpot2003 | Philpot | 2003 | Philpot Espinosa Bear Evidence for altered NMDA receptor function as a basis for metaplasticity in visual cortex Journal of Neuroscience
+philpot2007 | Philpot | 2007 | Philpot Cho Bear Obligatory role of NR2A for metaplasticity in visual cortex Neuron
+yashiro2008 | Yashiro | 2008 | Yashiro Philpot Regulation of NMDA receptor subunit expression and its implications for LTD, LTP, and metaplasticity Neuropharmacology
+hofer2009 | Hofer | 2009 | Hofer Mrsic-Flogel Bonhoeffer Hübener Experience leaves a lasting structural trace in cortical circuits Nature
+yang2009 | Yang | 2009 | Yang Pan Gan Stably maintained dendritic spines are associated with lifelong memories Nature
+keck2008 | Keck | 2008 | Keck Mrsic-Flogel Vaz Afonso Eysel Bonhoeffer Hübener Massive restructuring of neuronal circuits during functional reorganization of adult visual cortex Nature Neuroscience
+xu2009 | Xu | 2009 | Xu Yu Perlik Tobin Zweig Tennant Jones Zuo Rapid formation and selective stabilization of synapses for enduring motor memories Nature
+nayebi2020 | Nayebi | 2020 | Nayebi Srivastava Ganguli Yamins Identifying learning rules from neural network observables Advances in Neural Information Processing Systems
+confavreux2020 | Confavreux | 2020 | Confavreux Zenke Agnes Lillicrap Vogels A meta-learning approach to (re)discover plasticity rules that carve a desired function into a neural network Advances in Neural Information Processing Systems
+bock2011 | Bock | 2011 | Bock Lee Kerlin Andermann Hood Wetzel Yurgenson Soucy Kim Reid Network anatomy and in vivo physiology of visual cortical neurons Nature
+turner2022 | Turner | 2022 | Turner Macrina Bae Yang Reconstruction of neocortex: organelles, compartments, cells, circuits, and activity Cell
+dorkenwald2024 | Dorkenwald | 2024 | Dorkenwald Matsliah Sterling Neuronal wiring diagram of an adult brain Nature
+winding2023 | Winding | 2023 | Winding Pedigo Barnes The connectome of an insect brain Science
+shapsoncoe2024 | Shapson-Coe | 2024 | Shapson-Coe Januszewski Berger A petavoxel fragment of human cerebral cortex reconstructed at nanoscale resolution Science
+walker2019 | Walker | 2019 | Walker Sinz Cobos Inception loops discover what excites neurons most using deep predictive models Nature Neuroscience
+bashivan2019 | Bashivan | 2019 | Bashivan Kar DiCarlo Neural population control via deep image synthesis Science
+lurz2021 | Lurz | 2021 | Lurz Bashiri Willeke Generalization in data-driven models of primary visual cortex International Conference on Learning Representations
+mccullagh1989 | McCullagh | 1989 | McCullagh Nelder Generalized Linear Models second edition Chapman and Hall
+cameron2013 | Cameron | 2013 | Cameron Trivedi Regression Analysis of Count Data second edition Cambridge University Press
+wagenmakers2012 | Wagenmakers | 2012 | Wagenmakers Wetzels Borsboom van der Maas Kievit An agenda for purely confirmatory research Perspectives on Psychological Science
+markram1997b | Markram | 1997 | Markram Lübke Frotscher Roth Sakmann Physiology and anatomy of synaptic connections between thick tufted pyramidal neurones in the developing rat neocortex Journal of Physiology
+feldmeyer1999 | Feldmeyer | 1999 | Feldmeyer Egger Lübke Sakmann Reliable synaptic connections between pairs of excitatory layer 4 neurones within a single barrel of developing rat somatosensory cortex Journal of Physiology
+fares2009 | Fares | 2009 | Fares Stepanyants Cooperative synapse formation in the neocortex PNAS
+deger2012 | Deger | 2012 | Deger Helias Rotter Diesmann Spike-timing dependence of structural plasticity explains cooperative synapse formation in the neocortex PLoS Computational Biology
+zenke2015 | Zenke | 2015 | Zenke Agnes Gerstner Diverse synaptic plasticity mechanisms orchestrated to form and retrieve memories in spiking neural networks Nature Communications
+lee2019 | Lee | 2019 | Lee Kirkwood Mechanisms of homeostatic synaptic plasticity in vivo Frontiers in Cellular Neuroscience
+tononi2014 | Tononi | 2014 | Tononi Cirelli Sleep and the price of plasticity: from synaptic and cellular homeostasis to memory consolidation and integration Neuron
+cooke2015 | Cooke | 2015 | Cooke Komorowski Kaplan Gavornik Bear Visual recognition memory, manifested as long-term habituation, requires synaptic plasticity in V1 Nature Neuroscience
+ko2013 | Ko | 2013 | Ko Cossell Baragli Antolik Clopath Hofer Mrsic-Flogel The emergence of functional microcircuits in visual cortex Nature
+wang2007 | Wang | 2007 | Wang Burkhalter Area map of mouse visual cortex Journal of Comparative Neurology
+glickfeld2017 | Glickfeld | 2017 | Glickfeld Olsen Higher-order areas of the mouse visual cortex Annual Review of Vision Science
+chen2013 | Chen | 2013 | Chen Wardill Sun Pulver Renninger Baohan Schreiter Kerr Orger Jayaraman Looger Svoboda Kim Ultrasensitive fluorescent proteins for imaging neuronal activity Nature
+dorkenwald2022fw | Dorkenwald | 2022 | Dorkenwald McKellar Macrina FlyWire: online community for whole-brain connectomics Nature Methods
+schneidermizell2016 | Schneider-Mizell | 2016 | Schneider-Mizell Gerhard Longair Quantitative neuroanatomy for connectomics in Drosophila eLife
+ding2023 | Ding | 2023 | Ding Fahey Papadopoulos Bidirectional multi-scale functional connectomics of the mouse visual cortex bioRxiv 2023
+celii2025 | Celii | 2025 | Celii NEURD offers automated proofreading and feature extraction for connectomics Nature
+gamlin2025 | Gamlin | 2025 | Gamlin Connectomics of predicted Sst transcriptomic types in mouse visual cortex Nature
+weis2025 | Weis | 2025 | Weis An unsupervised map of excitatory neurons' dendritic morphology in the mouse visual cortex Nature
+bienenstock1980 | Bienenstock | 1980 | Bienenstock A theory of the development of neuronal selectivity Thesis Brown University
+cooper1979 | Cooper | 1979 | Cooper Liberman Oja A theory for the acquisition and loss of neuron specificity in visual cortex Biological Cybernetics
+intrator1992b | Intrator | 1992 | Intrator Feature extraction using an unsupervised neural network Neural Computation
+shouval1997 | Shouval | 1997 | Shouval Intrator Law Cooper Effect of binocular cortical misalignment on ocular dominance and orientation selectivity Neural Computation
+rozell2008 | Rozell | 2008 | Rozell Johnson Baraniuk Olshausen Sparse coding via thresholding and local competition in neural circuits Neural Computation
+olshausen1996 | Olshausen | 1996 | Olshausen Field Emergence of simple-cell receptive field properties by learning a sparse code for natural images Nature
+bell1997 | Bell | 1997 | Bell Sejnowski The independent components of natural scenes are edge filters Vision Research
+sjostrom2008 | Sjöström | 2008 | Sjöström Rancz Roth Häusser Dendritic excitability and synaptic plasticity Physiological Reviews
+larkum2013 | Larkum | 2013 | Larkum A cellular mechanism for cortical associations: an organizing principle for the cerebral cortex Trends in Neurosciences
+spruston2008 | Spruston | 2008 | Spruston Pyramidal neurons: dendritic structure and synaptic integration Nature Reviews Neuroscience
+harvey2007 | Harvey | 2007 | Harvey Svoboda Locally dynamic synaptic learning rules in pyramidal neuron dendrites Nature
+govindarajan2006 | Govindarajan | 2006 | Govindarajan Kelleher Tonegawa A clustered plasticity model of long-term memory engrams Nature Reviews Neuroscience
+kleindienst2011 | Kleindienst | 2011 | Kleindienst Winnubst Roth-Alpermann Bonhoeffer Lohmann Activity-dependent clustering of functional synaptic inputs on developing hippocampal dendrites Neuron
+lee2016b | Lee | 2016 | Lee Soares Thivierge Gomez Fernandez Yang Glushakova Schaefer Yamada Kosik Ouyang Activity-dependent clustered synaptic plasticity Nature Communications
+elston2003 | Elston | 2003 | Elston Cortex, cognition and the cell: new insights into the pyramidal neuron and prefrontal function Cerebral Cortex
+branco2010 | Branco | 2010 | Branco Häusser The single dendritic branch as a fundamental functional unit in the nervous system Current Opinion in Neurobiology
+stuart2015 | Stuart | 2015 | Stuart Spruston Dendritic integration: 60 years of progress Nature Neuroscience
+cirelli2020 | Cirelli | 2020 | Cirelli Tononi Effects of sleep and waking on the synaptic ultrastructure Philosophical Transactions B
+devivo2017 | de Vivo | 2017 | de Vivo Bellesi Marshall Bushong Ellisman Tononi Cirelli Ultrastructural evidence for synaptic scaling across the wake/sleep cycle Science
+diering2017 | Diering | 2017 | Diering Nirujogi Roth Worley Pandey Huganir Homer1a drives homeostatic scaling-down of excitatory synapses during sleep Science
+goel2007 | Goel | 2007 | Goel Lee Persistence of experience-induced homeostatic synaptic plasticity through adulthood in superficial layers of mouse visual cortex Journal of Neuroscience
+maffei2008 | Maffei | 2008 | Maffei Turrigiano Multiple modes of network homeostasis in visual cortical layer 2/3 Journal of Neuroscience
+kaneko2008 | Kaneko | 2008 | Kaneko Stellwagen Malenka Stryker Tumor necrosis factor-alpha mediates one component of competitive, experience-dependent plasticity in developing visual cortex Neuron
+mrsicflogel2007 | Mrsic-Flogel | 2007 | Mrsic-Flogel Hofer Ohki Reid Bonhoeffer Hübener Homeostatic regulation of eye-specific responses in visual cortex during ocular dominance plasticity Neuron
+ranson2012 | Ranson | 2012 | Ranson Cheetham Fox Sengpiel Homeostatic plasticity mechanisms are required for juvenile, but not adult, ocular dominance plasticity PNAS
+clopath2016 | Clopath | 2016 | Clopath Bonhoeffer Hübener Rose Variance and invariance of neuronal long-term representations Philosophical Transactions B
+rose2016 | Rose | 2016 | Rose Jaepel Hübener Bonhoeffer Cell-specific restoration of stimulus preference after monocular deprivation in the visual cortex Science
+chklovskii2004b | Chklovskii | 2004 | Chklovskii Synaptic connectivity and neuronal morphology: two sides of the same coin Neuron
+wen2009 | Wen | 2009 | Wen Stepanyants Elston Grosberg Chklovskii Maximization of the connectivity repertoire as a statistical principle governing the shapes of dendritic arbors PNAS
+stepanyants2005 | Stepanyants | 2005 | Stepanyants Chklovskii Neurogeometry and potential synaptic connectivity Trends in Neurosciences
+escobar2008 | Escobar | 2008 | Escobar Stepanyants Chklovskii Structural plasticity and potential synaptic connectivity in the cortex Journal of Neuroscience
+kalisman2005 | Kalisman | 2005 | Kalisman Silberberg Markram The neocortical microcircuit as a tabula rasa PNAS
+hill2012 | Hill | 2012 | Hill Wang Riachi Schürmann Markram Statistical connectivity provides a sufficient foundation for specific functional connectivity in neocortical neural microcircuits PNAS
+binzegger2004 | Binzegger | 2004 | Binzegger Douglas Martin A quantitative map of the circuit of cat primary visual cortex Journal of Neuroscience
+braitenberg1998 | Braitenberg | 1998 | Braitenberg Schüz Cortex: Statistics and Geometry of Neuronal Connectivity Springer
+loewenstein2015 | Loewenstein | 2015 | Loewenstein Yanover Rumpel Predicting the dynamics of network activity in the neocortex from synaptic turnover Journal of Neuroscience
+ziv2018 | Ziv | 2018 | Ziv Brenner Synaptic tenacity or lack thereof: spontaneous remodeling of synapses Trends in Neurosciences
+berry2017 | Berry | 2017 | Berry Nedivi Spine dynamics: are they all the same? Neuron
+holtmaat2006 | Holtmaat | 2006 | Holtmaat Wilbrecht Knott Welker Svoboda Experience-dependent and cell-type-specific spine growth in the neocortex Nature
+moczulska2013 | Moczulska | 2013 | Moczulska Tinter-Thiede Peter Ushakova Wernle Bathellier Rumpel Dynamics of dendritic spines in the mouse auditory cortex during memory formation and memory recall PNAS

@@ -1,0 +1,12 @@
+a81b483ffadb19bc38899bb2fe6f4cc5  README_confirm.txt
+254e23028c911e531e9dfa90c1245d93  confirm_cotravel.py
+aae5ea47f80a304bdf98e1f47233b336  confirm_l1d.py
+26348f2824b0835e10d8888f759c1fc1  mic_stage1.py
+1ce2f6eef99c16c3bde8bfeec1fbe305  pilot_l1.py
+46881ad42451315da59fa993215d1a9d  pilot_l1b.py
+c411505ed6384302ce9debcb9d6172f0  pilot_l1d.py
+eaebfaf229d9f5bfc99d4cb522bd296e  run_confirm.sh
+b24d27c4cfa4e1107f51d4c6432613ef  run_cotravel.sh
+eba375e6c67c6c279e2fe7f7fe825ba9  status_confirm.sh
+3f49f1c9092544d586b486a6f70fde35  test_confirm.py
+25efe765163ec1d9f6a986cea193ffee  test_cotravel.py
