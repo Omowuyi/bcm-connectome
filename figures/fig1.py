@@ -80,7 +80,8 @@ for k, (nm, ax_, pr, cn, sy, role) in enumerate(sets):
     axf.text(0.05, y0 - 0.06, nm, fontsize=6.5, fontweight='bold', transform=axf.transAxes, va='top')
     axf.text(0.05, y0 - 0.15, '%d axons · %s candidate pairs\n%s%s' % (ax_, format(pr, ','), ('%s connected · %s synapses\n' % (format(cn, ','), format(sy, ','))) if cn else '', role), fontsize=5.5, transform=axf.transAxes, va='top', linespacing=1.4)
     s = 0.28 * np.sqrt(pr / 2597228); axf.add_patch(plt.Rectangle((0.95 - s, y0 - 0.06 - s), s, s, color=col, alpha=0.5, transform=axf.transAxes, lw=0))
-axf.text(0.5, 0.5, '↓', fontsize=9, ha='center', va='center', transform=axf.transAxes)
+axf.annotate('', xy=(0.5, 0.485), xytext=(0.5, 0.535), xycoords='axes fraction', textcoords='axes fraction',   # an arrow in the gap between the boxes
+             arrowprops=dict(arrowstyle='-|>', color=C['ink'], lw=0.6, mutation_scale=5, shrinkA=0, shrinkB=0))
 label(fig, 114, 127, 'g')
 # d: the two sets in the volume, 3D: the 749 presynaptic somata and the 12,859 target somata of the fitted pairs
 # (positive dendritic length and every covariate present, as in every fit), the Fig. 1 pair marked

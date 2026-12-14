@@ -36,14 +36,34 @@ ah = np.array([k for k, h in enumerate(hits) if h]); aprox = aP[ah]
 fig = figure(180, 170)
 # ---- a: 3D close-up of the co-travel region
 ax = fig.add_axes([0.0, 0.66, 0.42, 0.33], projection='3d'); ax.set_proj_type('ortho')
-c0 = prox.mean(0); half = 45.0
+half = 45.0
+# the 90-um cube placed so that all three synapses of the pair lie inside it (5 um from every face) and, among such
+# placements on a 1-um grid, the one holding the most co-travel points (ties: nearest the co-travel centre)
+lo_s, hi_s = syn.min(0), syn.max(0); assert np.all(hi_s - lo_s <= 2 * (half - 5)), 'the synapses do not fit in the cube'
+cand = [np.arange(np.ceil(hi_s[k] - half + 5), np.floor(lo_s[k] + half - 5) + 1) for k in range(3)]
+G = np.stack(np.meshgrid(*cand, indexing='ij'), -1).reshape(-1, 3); pm = prox.mean(0)
+score = np.array([np.all(np.abs(aP[ah] - g) <= half, axis=1).sum() for g in G]); best = np.flatnonzero(score == score.max())
+c0 = G[best[np.argmin(np.linalg.norm(G[best] - pm, axis=1))]].astype(float)
 def segs(V, Ed): return np.stack([V[Ed[:, 0]], V[Ed[:, 1]]], 1)
-def inbox(V): return np.all(np.abs(V - c0) < half * 1.4, axis=1)
+def inbox(V): return np.all(np.abs(V - c0) <= half, axis=1)
+def clipbox(s):
+    # every segment cut at the faces of the cube shown (Liang-Barsky), so nothing is drawn outside the axes' box
+    lo, hi = c0 - half, c0 + half; p, d = s[:, 0], s[:, 1] - s[:, 0]; t0 = np.zeros(len(s)); t1 = np.ones(len(s)); ok = np.ones(len(s), bool)
+    for k in range(3):
+        dk = d[:, k]; z = dk == 0
+        ok &= ~(z & ((p[:, k] < lo[k]) | (p[:, k] > hi[k])))
+        with np.errstate(divide='ignore', invalid='ignore'):
+            ta = (lo[k] - p[:, k]) / dk; tb = (hi[k] - p[:, k]) / dk
+        tmin = np.where(z, -np.inf, np.minimum(ta, tb)); tmax = np.where(z, np.inf, np.maximum(ta, tb))
+        t0 = np.maximum(t0, tmin); t1 = np.minimum(t1, tmax)
+    ok &= t0 <= t1
+    return np.stack([p + t0[:, None] * d, p + t1[:, None] * d], 1)[ok]
 def add(V, Ed, color, lw, alpha):
-    s = segs(V, Ed); keep = inbox(s[:, 0]) | inbox(s[:, 1]); ax.add_collection3d(Line3DCollection(s[keep][:, :, [0, 2, 1]], colors=color, linewidths=lw, alpha=alpha))
+    s = clipbox(segs(V, Ed)); ax.add_collection3d(Line3DCollection(s[:, :, [0, 2, 1]], colors=color, linewidths=lw, alpha=alpha))
 add(dV, dE, C['dend'], 0.6, 0.8); add(aV, aE, C['axon'], 0.6, 0.9); add(dV, proxE, C['prox'], 2.2, 1.0)
-ax.scatter(aprox[:, 0], aprox[:, 2], aprox[:, 1], s=1.2, color=C['axon'], alpha=0.6, depthshade=False)
-ax.scatter(syn[:, 0], syn[:, 2], syn[:, 1], s=22, color=C['syn'], depthshade=False, zorder=10, edgecolor='k', linewidth=0.3)
+ia = inbox(aprox); isy = inbox(syn); print('fig3 a: %d of %d co-travel points and %d of %d synapses inside the cube shown' % (ia.sum(), len(aprox), isy.sum(), len(syn)))
+ax.scatter(aprox[ia, 0], aprox[ia, 2], aprox[ia, 1], s=1.2, color=C['axon'], alpha=0.6, depthshade=False)
+ax.scatter(syn[isy, 0], syn[isy, 2], syn[isy, 1], s=22, color=C['syn'], depthshade=False, zorder=10, edgecolor='k', linewidth=0.3)
 for i in range(3): ax.set_xlim(c0[0] - half, c0[0] + half) if i == 0 else None
 ax.set_ylim(c0[2] - half, c0[2] + half); ax.set_zlim(c0[1] + half, c0[1] - half); ax.view_init(elev=18, azim=-55)
 ax.set_xlabel('x (µm)', labelpad=-6); ax.set_ylabel('z (µm)', labelpad=-6); ax.set_zlabel('Depth (µm)', labelpad=-6)

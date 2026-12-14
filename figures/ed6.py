@@ -12,11 +12,11 @@ ax = panel(fig, 12, 8, 50, 42)
 for D in Ds:
     c = [r['coef'] for r in R if r['D'] == D]; ax.hist(c, bins=20, color=cols[D], alpha=0.8, lw=0, label='D = %g (n = %d)' % (D, len(c)))
 ax.axvline(real['coef'], color=C['BCM'], lw=0.8, ls=(0, (4, 2))); ax.text(real['coef'], ax.get_ylim()[1] * 0.95, ' Real counts', color=C['BCM'], fontsize=5.5, va='top')
-ax.set_xlabel('BCM coefficient, condition (a) alone'); ax.set_ylabel('Reverse-causal cortices'); ax.legend(frameon=False, fontsize=5.5, loc='upper right'); label(fig, 2, 4, 'a')
+ax.set_xlabel('BCM coefficient, condition (a) alone'); ax.set_ylabel('Reverse-causal cortices'); ax.legend(frameon=False, fontsize=5.5, loc='upper center', bbox_to_anchor=(0.6, 1.0)); label(fig, 2, 4, 'a')   # legend in the empty middle, clear of the bars
 ax = panel(fig, 76, 8, 50, 42)
 for D in Ds:
     c = [r['coef_d'] for r in R if r['D'] == D and r['coef_d'] is not None]; ax.hist(c, bins=20, color=cols[D], alpha=0.8, lw=0)
-ax.axvline(real['coef_d'], color=C['BCM'], lw=0.8, ls=(0, (4, 2))); ax.text(real['coef_d'], ax.get_ylim()[1] * 0.95, 'Real counts ', color=C['BCM'], fontsize=5.5, va='top', ha='right')
+ax.axvline(real['coef_d'], color=C['BCM'], lw=0.8, ls=(0, (4, 2))); ax.annotate('Real\ncounts', xy=(real['coef_d'], ax.get_ylim()[1] * 0.97), xytext=(-2, 0), textcoords='offset points', color=C['BCM'], fontsize=5.5, va='top', ha='right')   # between the zero line and the dashed line
 ax.axvline(0, color=C['ink'], lw=0.5); ax.set_xlabel('BCM coefficient beyond the flexible covariance term (d)'); ax.set_ylabel('Reverse-causal cortices'); label(fig, 66, 4, 'b')
 ax = panel(fig, 140, 8, 38, 42)
 conds = [('a', 'a'), ('b', 'b'), ('d', 'd'), ('e', 'e'), ('f', 'f'), ('g', 'g'), ('go_tight', 'GO')]

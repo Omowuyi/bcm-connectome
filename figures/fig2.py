@@ -38,7 +38,7 @@ ax2 = panel(fig, 88, 60, 30, 36)
 mb = [np.mean([r['coef'] for r in S if r['rule'] == 'BCM' and r['D'] == d]) for d in Ds]; sb = [np.std([r['coef'] for r in S if r['rule'] == 'BCM' and r['D'] == d]) for d in Ds]
 ax2.fill_between(Ds, np.array(mb) - np.array(sb), np.array(mb) + np.array(sb), color=C['BCM'], alpha=0.2, lw=0); ax2.plot(Ds, mb, '-', color=C['BCM'])
 # labels where the curve is not: the held-out one right of the crossing, below its line; the exploratory one left of it, above its line
-for v, lab, c, dy, va, x0 in [(Cf['coef'], 'Held-out 0.096', C['ink'], -0.004, 'top', 0.35), (P['real']['coef'], 'Exploratory 0.105', C['grey'], 0.004, 'bottom', 0.1)]:
+for v, lab, c, dy, va, x0 in [(Cf['coef'], 'Held-out 0.096', C['ink'], -0.004, 'top', 0.35), (P['real']['coef'], 'Exploratory\n0.105', C['grey'], 0.004, 'bottom', 0.1)]:
     ax2.axhline(v, color=c, lw=0.6, ls=(0, (3, 2))); ax2.text(x0, v + dy, lab, fontsize=5, color=c, va=va)
 ax2.set_xscale('log'); ax2.set_xticks([0.1, 0.2, 0.5, 1]); ax2.set_xticklabels(['0.1', '0.2', '0.5', '1']); ax2.set_xlabel('Development strength'); ax2.set_ylabel('Fitted BCM coefficient')
 ax2.set_title('BCM-wired cortices (mean ± s.d.)', loc='left', fontsize=6, pad=2)

@@ -31,13 +31,13 @@ ax = panel(fig, 76, 66, 42, 40)
 y = np.linspace(0, 2.0, 200); th = 1.0; phi = y * (y - th)
 ax.plot(y, phi, color=C['BCM'], lw=1.0); ax.axhline(0, color=C['ink'], lw=0.5); ax.axvline(th, color=C['grey'], lw=0.5, ls=(0, (3, 2)))
 ax.fill_between(y, phi, 0, where=y < th, color=C['HEBB'], alpha=0.15, lw=0); ax.fill_between(y, phi, 0, where=y > th, color=C['BCM'], alpha=0.15, lw=0)
-ax.set_xlim(0, 2.0); ax.set_ylim(-0.65, 2.2); ax.set_xticks([0, th, 2]); ax.set_xticklabels(['0', 'θ', '2θ']); ax.set_yticks([0])
+ax.set_xlim(0, 2.0); ax.set_ylim(-1.0, 2.2); ax.set_xticks([0, th, 2]); ax.set_xticklabels(['0', 'θ', '2θ']); ax.set_yticks([0])
 ax.set_xlabel('Postsynaptic rate y relative to threshold θ'); ax.set_ylabel('Plasticity signal φ = y (y − θ)')
 r = RD['y']['ratio']; rc = RD['conn']['ratio']
-ax.text(0.5, -0.5, 'Below θ, synapses lost\n(%.2f of matched)' % r[0], ha='center', va='center', fontsize=5.5, color=C['HEBB'])
-ax.annotate('Above θ, synapses gained\n(%.2f of matched)' % max(r), xy=(1.62, 0.45), xytext=(0.5, 1.3), ha='center', va='center', fontsize=5.5, color=C['BCM'],
-            arrowprops=dict(arrowstyle='-|>', color=C['BCM'], lw=0.5, mutation_scale=5, shrinkA=1, shrinkB=0))
-ax.text(1.0, 2.05, 'Routing, co-travel −0.030', ha='center', va='center', fontsize=5.5, color=C['prox']); label(fig, 64, 62, 'e')
+# each side labelled under its own half, clear of the curve, the θ line and the axes (no arrow crosses a line)
+ax.text(0.5, -0.62, 'Below θ,\nsynapses lost\n(%.2f of matched)' % r[0], ha='center', va='center', fontsize=5.5, color=C['HEBB'])
+ax.text(1.5, -0.62, 'Above θ,\nsynapses gained\n(%.2f of matched)' % max(r), ha='center', va='center', fontsize=5.5, color=C['BCM'])
+ax.text(0.5, 1.8, 'Routing, co-travel\n−0.030', ha='center', va='center', fontsize=5.5, color=C['prox']); label(fig, 64, 62, 'e')
 # f: raw binned means
 ax = panel(fig, 130, 66, 34, 40); mid = np.array(RD['bins']['mid'])
 ax.errorbar(mid, RD['bins']['y'], yerr=1.96 * np.array(RD['bins']['y_se']), fmt='o', ms=2.2, color=C['BCM'], elinewidth=0.6, capsize=1, label='Synapses per pair')

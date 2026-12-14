@@ -34,10 +34,10 @@ python3 figures/ed6.py; python3 figures/ed89.py; python3 figures/edtable1.py
 ```
 
 `figures/fig1.py`, `rawdep.py`, `ed_new_data.py` and `edfigs.py` (Extended Data Fig. 5) also need the held-out pair table and the per-pair drives
-(`pairs/node_data_new.pkl`, `pairs/edge_data_new.pkl`, `fig4/pv.npz`), which are deposited with the data (Data availability) and pointed to by `NATC_DATA`:
+(`pairs/node_data_new.pkl`, `pairs/edge_data_new.pkl`, `fig4/pv.npz`), which `kits/natc_pairs_kit` rebuilds from the public MICrONS release and which are available from the author on reasonable request (too large for this repository); `NATC_DATA` points to them:
 
 ```
-export NATC_DATA=/path/to/deposited/data
+export NATC_DATA=/path/to/the/pair/data
 python3 figures/rawdep.py; python3 figures/fig1.py; python3 figures/edfigs.py; python3 figures/ed_new_data.py
 ```
 

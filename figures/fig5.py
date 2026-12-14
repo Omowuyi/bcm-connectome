@@ -38,7 +38,7 @@ for i, (k, name) in enumerate(order):
         ax.plot(x, yv[i] + off, marker=m, ms=2.8, color=c, lw=0, mec='none', label=('(%s)' % L) if i == 0 else None)
     ax.errorbar(r['coef'], yv[i] - 0.26, xerr=1.96 * r['se'], fmt='none', ecolor=C['BCM'], elinewidth=0.6, capsize=1, zorder=1)
 ax.axvline(0, color=C['ink'], lw=0.5); ax.set_yticks(yv); ax.set_yticklabels([n for _, n in order]); ax.set_xlim(-0.005, 0.12); ax.set_ylim(-2.0, len(order) - 0.5)
-ax.set_xlabel('BCM coefficient per s.d. of the rank-normal drive\n(bars, 95% interval of condition (a))'); ax.legend(frameon=False, ncol=5, loc='lower left', handletextpad=0.2, columnspacing=0.8, title='Condition', title_fontsize=6, bbox_to_anchor=(0.0, -0.02))
+ax.set_xlabel('BCM coefficient per s.d. of the rank-normal drive\n(bars, 95% interval of condition (a))'); ax.legend(frameon=False, ncol=5, loc='lower left', handletextpad=0.2, columnspacing=0.8, title='Condition', title_fontsize=6, bbox_to_anchor=(0.06, -0.02))   # starts right of the zero line
 for i, (k, name) in enumerate(order):
     ax.text(0.118, yv[i], 'GO' if rec(k)['go'] else 'NO GO', ha='right', va='center', fontsize=6, color=C['ink'])
 label(fig, 2, 4, 'a')
@@ -52,10 +52,11 @@ for i, (k, name) in enumerate(order):
         ax.plot([worst[1] / worst[2], worst[0]], [yv[i] + dx] * 2, color=col, lw=0.6)
 ax.axvline(0.05, color=C['HEBB'], lw=0.5, ls=(0, (3, 2))); ax.axvline(0.9, color=C['BCM'], lw=0.5, ls=(0, (3, 2)))
 ax.set_xscale('symlog', linthresh=0.1, linscale=0.6); ax.set_xlim(-0.003, 1.05); ax.set_ylim(-2.0, len(order) - 0.5); ax.set_xticks([0, 0.05, 0.1, 0.5, 1]); ax.set_xticklabels(['0', '0.05', '0.1', '0.5', '1'])
-ax.text(0.05, len(order) - 0.55, 'Null bound', fontsize=5.5, color=C['HEBB'], ha='center', va='bottom'); ax.text(0.9, len(order) - 0.55, 'BCM bar', fontsize=5.5, color=C['BCM'], ha='right', va='bottom')
+ax.text(0.05, 1.01, 'Null bound', fontsize=5.5, color=C['HEBB'], ha='center', va='bottom', transform=ax.get_xaxis_transform(), clip_on=False)   # above the axes, where the dashed lines end
+ax.text(0.9, 1.01, 'BCM bar', fontsize=5.5, color=C['BCM'], ha='right', va='bottom', transform=ax.get_xaxis_transform(), clip_on=False)
 ax.set_yticks(yv); ax.set_yticklabels([]); ax.set_xlabel('Fraction of simulated cortices accepted')
-ax.plot([], [], 'o', color=C['BCM'], ms=2.8, mec='none', label='BCM-wired (bar ≥ 0.9)'); ax.plot([], [], 's-', color=C['grey'], ms=2.6, mec='none', lw=0.6, label='Worst null rule at 0.25 (with 95% bound)')
-ax.plot([], [], 's-', color=C['ink'], ms=2.6, mec='none', lw=0.6, label='Worst null rule at 0.5'); ax.legend(frameon=False, loc='lower left', fontsize=5.2, handlelength=1.5, bbox_to_anchor=(0.12, -0.02))
+ax.plot([], [], 'o', color=C['BCM'], ms=2.8, mec='none', label='BCM-wired (bar ≥ 0.9)'); ax.plot([], [], 's-', color=C['grey'], ms=2.6, mec='none', lw=0.6, label='Worst null rule at 0.25\n(with 95% bound)')
+ax.plot([], [], 's-', color=C['ink'], ms=2.6, mec='none', lw=0.6, label='Worst null rule at 0.5'); ax.legend(frameon=False, loc='lower left', fontsize=5.2, handlelength=1.5, bbox_to_anchor=(0.06, -1.95), bbox_transform=ax.transData, borderaxespad=0)   # between the null bound and the BCM bar
 label(fig, 120, 4, 'b')
 # c: cluster-robust standard errors
 ax = panel(fig, 42, 80, 54, 22)
