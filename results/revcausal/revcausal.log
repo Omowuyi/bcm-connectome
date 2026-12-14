@@ -1,0 +1,5 @@
+[12-10 09:50:21] reverse-causal control start (seed 20261210): /home/omowuyi/natc_confirm/pairs, 2597228 pairs, 749 presynaptic cells; strengths [0.25, 0.5]; 100 cortices each; 32 processes
+[12-10 10:15:11]   invariance: scaling every cell by a random factor (sd of log factor 0.5) changes the BCM drive by at most 1.1e-12 and the COV drive by at most 3.6e-15; HEBB changes (max 57)
+[12-10 15:00:23]   strength 0.25 reverse-causal cortices: BCM accepted 0 of 100 (upper bound 0.030, bound met); condition (a) alone 100; mean BCM coefficient 0.0999; targets imprinted 11885
+[12-10 15:00:23]   strength 0.5  reverse-causal cortices: BCM accepted 0 of 100 (upper bound 0.030, bound met); condition (a) alone 100; mean BCM coefficient 0.5542; targets imprinted 11890
+[12-10 15:00:23] NATC REVCAUSAL DONE (bound met at [0.25, 0.5] / exceeded at none)

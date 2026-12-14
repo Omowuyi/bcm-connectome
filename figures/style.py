@@ -1,5 +1,10 @@
 """Nature figure style: 89/183 mm widths, Helvetica-metric sans (Liberation Sans), 5-7 pt text, 8 pt bold lower-case panel
 labels, 0.5 pt lines, no gridlines, Okabe-Ito colour-blind-safe palette, vector PDF + 300-dpi PNG."""
+import os
+RESULTS = os.environ.get('NATC_RESULTS', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'results'))
+DATA = os.environ.get('NATC_DATA', RESULTS)
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'out'); os.makedirs(OUT, exist_ok=True)
+
 import matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt, numpy as np
 from matplotlib import font_manager
@@ -13,7 +18,9 @@ plt.rcParams.update({'font.family': 'Liberation Sans', 'font.size': 7, 'axes.lab
 C = {'BCM': '#0072B2', 'COV': '#E69F00', 'HEBB': '#D55E00', 'COVHEBB': '#009E73', 'NONE': '#7F7F7F', 'grey': '#9A9A9A', 'light': '#D9D9D9', 'ink': '#222222', 'axon': '#0072B2', 'dend': '#8C8C8C', 'prox': '#E69F00', 'syn': '#C0161D'}
 NAME = {'BCM': 'BCM', 'COV': 'Covariance', 'HEBB': 'Hebbian', 'COVHEBB': 'Saturating sum', 'NONE': 'No rule'}
 
-def figure(width_mm=183, height_mm=120):
+def figure(width_mm=180, height_mm=120):
+    """Nature sizes: 90 or 180 mm wide, at most 170 mm deep"""
+    width_mm = min(width_mm, 180); assert height_mm <= 170, height_mm
     return plt.figure(figsize=(width_mm * MM, height_mm * MM))
 
 def panel(fig, x_mm, y_mm, w_mm, h_mm):
